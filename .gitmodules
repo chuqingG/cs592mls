@@ -1,0 +1,6 @@
+[submodule "third_party/ChatDev"]
+	path = third_party/ChatDev
+	url = git@github.com:chuqingG/ChatDev.git
+[submodule "third_party/MetaGPT"]
+	path = third_party/MetaGPT
+	url = git@github.com:chuqingG/MetaGPT.git
