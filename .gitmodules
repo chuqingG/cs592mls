@@ -4,3 +4,9 @@
 [submodule "third_party/MetaGPT"]
 	path = third_party/MetaGPT
 	url = git@github.com:chuqingG/MetaGPT.git
+[submodule "third_party/AutoGen"]
+	path = third_party/AutoGen
+	url = https://github.com/ag2ai/ag2.git
+[submodule "third_party/Camel"]
+	path = third_party/Camel
+	url = https://github.com/camel-ai/camel.git
